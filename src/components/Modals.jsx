@@ -20,7 +20,7 @@ function Modals({ member, handleClose, handleChange }) {
               <img style={{ width: '200px' }} src={`images/${member.slug}.svg`} alt={member.name} />
               <hgroup>
                 <h1>{member.name}</h1>
-                <p>{member.bio}</p>
+                <p style={{ lineHeight: '1.6', paddingRight: '2rem' }}>{member.bio}</p>
               </hgroup>
             </div>
           </hgroup>

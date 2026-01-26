@@ -11,8 +11,8 @@ function Nav({ cast, onChoice }) {
         <li><ToggleTheme /></li>
         <li>
           <details className="dropdown">
-            <summary>Cast</summary>
-            <ul dir="rtl">
+            <summary style={{ fontSize: '0.85rem', lineHeight: '1.5rem', backgroundColor: 'var(--pico-color-violet-500)', color: 'white', fontWeight: 'bold' }}>Cast</summary>
+            <ul dir="rtl" style={{ fontSize: '0.85rem' }}>
               {cast.map(member => (
                 <li key={member.id}>
                   <a href="#" onClick={() => { onChoice(member) }}>{member.name}</a>
